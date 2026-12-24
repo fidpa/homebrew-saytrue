@@ -12,8 +12,8 @@
 # ============================================================================
 
 cask "saytrue" do
-  version "0.8.0"
-  sha256 "66b2fdbb0bccf0956c2fa1c5d20d240040401432f38b93662a5291f712600145"
+  version "0.9.0"
+  sha256 "ac459567565ed8eab6e381ce7ba79005bdb38c654572db681ed82611295ac4ff"
 
   url "https://github.com/fidpa/saytrue-releases/releases/download/v#{version}/saytrue-#{version}-macos-universal-free.dmg"
   name "Saytrue"
