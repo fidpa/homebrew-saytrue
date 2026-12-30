@@ -45,4 +45,4 @@ Saytrue braucht ein Sprachmodell: Ollama auf diesem Mac (`brew install ollama`),
 
 ## Lizenz
 
-Source-Available, alle Rechte vorbehalten. Details im [Saytrue-Releases-Repository](https://github.com/fidpa/saytrue-releases).
+Alle Rechte vorbehalten. Nutzungsbedingungen: [saytrue.de/eula](https://saytrue.de/eula/)
